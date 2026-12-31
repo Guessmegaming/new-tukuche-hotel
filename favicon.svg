@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#5B3A29"/>
+  <polygon points="32,8 48,36 16,36" fill="#D4A574" opacity="0.4"/>
+  <polygon points="24,16 40,36 8,36" fill="#D4A574" opacity="0.3"/>
+  <text x="32" y="52" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-weight="bold" fill="#F5E6D3" letter-spacing="2">HT</text>
+</svg>
